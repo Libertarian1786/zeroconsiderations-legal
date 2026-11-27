@@ -1,21 +1,63 @@
-/* Zero Considerations — 2026-11 store look (camo, condensed amber headlines, mono kickers).
+/* Zero Considerations — 2026-11 store look (camo header, condensed amber headlines, mono kickers).
+   Linked last on every page so it wins over each page's own older styles.
    No web fonts are fetched: the condensed and mono faces come from the device. */
 :root{
-  --bg:#0B0E11; --card:#121821; --line:#232a33;
+  color-scheme:dark;
+  --bg:#0B0E11; --card:#121821; --line:#26303b;
   --ink:#F4F6F8; --dim:#A7B0BC; --accent:#F59E0B; --accent-2:#FBBF24; --accent-ink:#0B0E11;
   --display:"Barlow Condensed","Avenir Next Condensed","Bahnschrift","Roboto Condensed","Arial Narrow",sans-serif-condensed,"Helvetica Neue",Arial,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,"Roboto Mono",monospace;
 }
+html{background:#0B0E11}
+/* camo behind the whole page, fixed to the screen (a pseudo-element so it also stays put on iPhone) */
+body{color:var(--ink);background:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(11,14,17,.58),rgba(11,14,17,.74)),url(/store-assets/v4/camo.jpg) center/cover no-repeat #0B0E11}
+
+/* type */
 h1,h2,.display{font-family:var(--display);font-stretch:condensed;font-weight:700;text-transform:uppercase;
-  letter-spacing:.005em;line-height:.95;text-wrap:balance}
-h2{font-size:clamp(1.9rem,5vw,2.8rem);margin:0 0 .7rem}
-h3{letter-spacing:-.005em}
-h2 em,h1 em,.display em{font-style:normal;color:var(--accent)}
-.kicker{display:inline-block;font-family:var(--mono);font-weight:600;font-size:.78rem;letter-spacing:.14em;
+  letter-spacing:.005em;line-height:.95;text-wrap:balance;color:var(--ink)}
+h1{font-size:clamp(2.3rem,7.5vw,4rem);margin:0 0 1rem}
+h2{font-size:clamp(1.7rem,4.6vw,2.5rem);margin:2.6rem 0 .7rem}
+h3{letter-spacing:-.005em;color:var(--ink)}
+h1 em,h2 em,.display em{font-style:normal;color:var(--accent)}
+a{color:var(--accent)}
+strong,b{color:var(--ink)}
+
+/* brand mark + kicker */
+.zc-brand{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);margin:0 0 1.6rem}
+.zc-brand img{width:40px;height:40px;border-radius:10px;display:block}
+.zc-brand span{font-family:var(--display);font-stretch:condensed;font-weight:600;font-size:1.05rem;letter-spacing:.16em;text-transform:uppercase}
+.zc-brand:hover span{color:var(--accent)}
+.zc-brandrow{margin:0}
+.kicker{display:inline-block;font-family:var(--mono);font-weight:600;font-size:.76rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--accent-ink);background:var(--accent);padding:.32rem .6rem .28rem .72rem;
   border-radius:5px;margin:0 0 .9rem;line-height:1.2}
-.btn-primary,.btn.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.04em;font-size:1.08rem}
-.card,.step{border-radius:12px}
+.kicker + h1,.kicker + h2{margin-top:0}
+
+/* buttons */
+.btn{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.04em;font-size:1.1rem;
+  font-weight:700;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);border-radius:10px}
+.btn:hover{background:var(--accent-2);border-color:var(--accent-2)}
+.btn.ghost,.btn-ghost,.btn.secondary,.btn.alt{background:rgba(18,24,33,.85);color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover,.btn-ghost:hover,.btn.secondary:hover,.btn.alt:hover{border-color:var(--accent);background:rgba(18,24,33,.95)}
+
+/* boxes */
+.card,.step,.note,.how{background:var(--card);border-color:var(--line);border-radius:12px}
+.cta,.app{position:relative;overflow:hidden;border:1px solid rgba(245,158,11,.55);border-radius:14px;
+  background:linear-gradient(180deg,rgba(11,14,17,.78),rgba(11,14,17,.9)),url(/store-assets/v4/camo.jpg) center/cover}
+.cta p,.app p{color:var(--dim)}
+.cta strong{color:var(--ink)}
+.safety{border-color:rgba(245,158,11,.3)}
+
+/* tables */
+th{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+td,th{border-bottom-color:var(--line)}
+
+/* numbers */
 .stat b{font-family:var(--display);font-stretch:condensed;font-size:2.6rem;letter-spacing:.01em}
-a{color:var(--accent)}
+.meta b{color:var(--accent)}
+
+footer{border-top-color:var(--line)}
+.fine,.fine a,.eff,.cta-fine,.note{color:var(--dim)}
+p,li{text-shadow:0 1px 2px rgba(0,0,0,.35)}

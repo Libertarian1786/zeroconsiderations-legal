@@ -1,0 +1,21 @@
+/* Zero Considerations — 2026-11 store look (camo, condensed amber headlines, mono kickers).
+   No web fonts are fetched: the condensed and mono faces come from the device. */
+:root{
+  --bg:#0B0E11; --card:#121821; --line:#232a33;
+  --ink:#F4F6F8; --dim:#A7B0BC; --accent:#F59E0B; --accent-2:#FBBF24; --accent-ink:#0B0E11;
+  --display:"Barlow Condensed","Avenir Next Condensed","Bahnschrift","Roboto Condensed","Arial Narrow",sans-serif-condensed,"Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,"Roboto Mono",monospace;
+}
+h1,h2,.display{font-family:var(--display);font-stretch:condensed;font-weight:700;text-transform:uppercase;
+  letter-spacing:.005em;line-height:.95;text-wrap:balance}
+h2{font-size:clamp(1.9rem,5vw,2.8rem);margin:0 0 .7rem}
+h3{letter-spacing:-.005em}
+h2 em,h1 em,.display em{font-style:normal;color:var(--accent)}
+.kicker{display:inline-block;font-family:var(--mono);font-weight:600;font-size:.78rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent-ink);background:var(--accent);padding:.32rem .6rem .28rem .72rem;
+  border-radius:5px;margin:0 0 .9rem;line-height:1.2}
+.btn-primary,.btn.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.04em;font-size:1.08rem}
+.card,.step{border-radius:12px}
+.stat b{font-family:var(--display);font-stretch:condensed;font-size:2.6rem;letter-spacing:.01em}
+a{color:var(--accent)}

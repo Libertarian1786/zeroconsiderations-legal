@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zero Considerations — Sight In Your Rifle or Pistol From a Photo | Offline Zeroing &amp; Ballistics</title>
-<meta name="description" content="Sight in your rifle or pistol from one photo: the app finds your bullet holes, measures the group, and gives exact turret clicks — then confirm with a group. Offline zeroing and ballistics: 852 firearms, 1,273 optics, 512 factory loads, 540 to-scale reticles.">
+<meta name="description" content="Sight in your rifle or pistol from one photo: the app finds your bullet holes, measures the group, and gives exact turret clicks — then confirm with a group. Offline zeroing and ballistics: 852 firearms, 1,304 optics, 512 factory loads, 540 to-scale reticles.">
 <link rel="icon" type="image/png" sizes="64x64" href="/store-assets/favicon_64.png">
 <link rel="canonical" href="https://zeroconsiderations.com/">
 <meta property="og:title" content="Zero Considerations">
@@ -125,17 +125,36 @@
   footer a{color:var(--dim)}
   .safety{background:rgba(245,165,36,.07);border:1px solid rgba(245,165,36,.28);
           border-radius:12px;padding:1rem 1.25rem;color:var(--dim);font-size:.92rem;margin-top:1.5rem}
+
+  /* 2026-11 store look */
+  .hero{position:relative;background:#0B0E11 url(/store-assets/v4/camo.jpg) center/cover no-repeat;border-bottom:1px solid var(--line)}
+  .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,14,17,.55) 0%,rgba(11,14,17,.72) 55%,#0B0E11 100%)}
+  .hero .wrap{position:relative}
+  .hero header{padding:3rem 0 2.2rem}
+  .brandline{display:flex;align-items:center;justify-content:center;gap:.7rem;margin:0 0 1.6rem}
+  .brandline .logo{width:56px;height:56px;border-radius:13px;margin:0}
+  .brandline span{font-family:var(--display);font-stretch:condensed;font-weight:600;font-size:1.25rem;letter-spacing:.16em;text-transform:uppercase}
+  .hero h1{font-size:clamp(3.2rem,12vw,6.2rem);margin:0 0 .9rem}
+  .hero h1 em{display:block}
+  .hero .tag{color:var(--ink);max-width:36ch;font-size:clamp(1.05rem,2.6vw,1.25rem)}
+  .offer{margin:1.4rem auto 0;display:flex;gap:.6rem 1.4rem;justify-content:center;flex-wrap:wrap;font-size:1.02rem}
+  .offer b{color:var(--accent)}
+  .shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.25rem 0 1rem;margin-top:1.5rem}
+  .shots img{flex:0 0 min(230px,62vw);width:min(230px,62vw);height:auto;aspect-ratio:600/1300;object-fit:cover;border-radius:14px;border:1px solid var(--line);scroll-snap-align:start}
+  .watch video{aspect-ratio:886/1920}
 </style>
+<link rel="stylesheet" href="/store-assets/v4/brand.css?v=1">
 </head>
 <body>
 
-<div class="wrap">
+<div class="hero"><div class="wrap">
   <header>
-    <img class="logo" src="store-assets/zc_icon_512.png" alt="Zero Considerations icon">
-    <h1>Zero Considerations</h1>
+    <div class="brandline"><img class="logo" src="store-assets/zc_icon_512.png" alt="Zero Considerations icon"><span>Zero Considerations</span></div>
+    <span class="kicker">Sight in your scope</span>
+    <h1>Photo in. <em>Clicks out.</em></h1>
     <p class="tag">Photograph your target. Get the exact clicks. Works with no signal.</p>
-    <p class="price"><b>$9.99</b> one-time</p>
-    <p class="note" style="margin-top:-.4rem">No subscription. No ads. No account. Buy it once, keep it.</p>
+    <p class="offer"><span>iPhone: <b>5 free sessions</b>, then $9.99 once</span><span>Android: <b>$9.99</b> one-time</span></p>
+    <p class="note" style="margin-top:.5rem">No subscription. No ads. No account.</p>
     <div class="badges" style="margin:2rem 0 .9rem">
       <a class="badge badge-apple" href="https://apps.apple.com/app/id6792565250">
         <svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><path fill="#fff" d="M21.6 15.9c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.7 1.1-4.6 1.1-.9 0-2.4-1.1-4-1-2 0-3.9 1.2-5 3-2.1 3.7-.5 9.1 1.5 12.1 1 1.5 2.2 3.1 3.8 3 1.5-.1 2.1-1 3.9-1s2.3 1 4 1c1.6 0 2.7-1.5 3.7-2.9 1.2-1.7 1.6-3.3 1.7-3.4-.1-.1-3.2-1.3-3.2-4.9zM18.6 6.6c.8-1 1.4-2.4 1.2-3.8-1.2 0-2.7.8-3.5 1.8-.8.9-1.5 2.3-1.3 3.7 1.4.1 2.8-.7 3.6-1.7z"/></svg>
@@ -150,12 +169,12 @@
       <a class="btn btn-ghost" href="/targets/">Free printable sight-in targets</a>
     </div>
   </header>
-</div>
+</div></div>
 
 <div class="wrap">
   <section class="watch" id="watch">
-    <video autoplay loop controls muted playsinline preload="metadata" poster="/press/media/zc-demo-9x16-poster.jpg" aria-label="26-second demo: photograph the target, tap the aim point, type the target size, it finds your hits for you to check and gives you the clicks, then the ballistic calculator and your reticle">
-      <source src="/press/media/zc-demo-9x16-1080x1920.mp4?v=1" type="video/mp4">
+    <video autoplay loop controls muted playsinline preload="metadata" poster="/press/media/zc-store-9x16-poster.jpg" aria-label="26-second demo: photograph the target, tap the aim point, type the target size, it finds your hits for you to check and gives you the clicks, then the ballistic calculator and your reticle">
+      <source src="/press/media/zc-store-9x16-720.mp4?v=1" type="video/mp4">
     </video>
     <p>26 seconds: photograph the target, tap where you were aiming, type the target size, watch it find your hits, check them, and get the clicks. Then the ballistic calculator and your reticle, drawn to spec.</p>
   </section>
@@ -164,12 +183,13 @@
 <div class="wrap">
   <section id="get">
     <div class="beta-box">
+      <span class="kicker">Get the app</span>
       <h2>Get Zero Considerations</h2>
       <p class="lede" style="margin-bottom:0">One purchase. Every feature. Yours for good.</p>
 
       <div class="two">
         <div class="step">
-          <h3>$9.99 &mdash; one time</h3>
+          <h3>Try it free on iPhone. $9.99 once to keep it.</h3>
           <ul class="clean" style="margin-bottom:1rem">
             <li>The complete app, nothing held back</li>
             <li>No subscription, ever</li>
@@ -182,9 +202,9 @@
         <div class="step">
           <h3>Where to get it</h3>
           <p style="margin:.2rem 0 1rem;color:var(--dim);font-size:.95rem">
-            <strong>Out now on both stores.</strong> One purchase on the store of
-            your platform &mdash; <strong>$9.99</strong>, no subscription, and free
-            updates from then on.</p>
+            <strong>Out now on both stores.</strong> iPhone: free download with
+            <strong>5 free sessions</strong>, then <strong>$9.99</strong> once to unlock.
+            Android: <strong>$9.99</strong> one-time. No subscription, free updates.</p>
           <div class="badges" style="justify-content:flex-start">
             <a class="badge badge-apple" href="https://apps.apple.com/app/id6792565250">
               <svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><path fill="#fff" d="M21.6 15.9c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.7 1.1-4.6 1.1-.9 0-2.4-1.1-4-1-2 0-3.9 1.2-5 3-2.1 3.7-.5 9.1 1.5 12.1 1 1.5 2.2 3.1 3.8 3 1.5-.1 2.1-1 3.9-1s2.3 1 4 1c1.6 0 2.7-1.5 3.7-2.9 1.2-1.7 1.6-3.3 1.7-3.4-.1-.1-3.2-1.3-3.2-4.9zM18.6 6.6c.8-1 1.4-2.4 1.2-3.8-1.2 0-2.7.8-3.5 1.8-.8.9-1.5 2.3-1.3 3.7 1.4.1 2.8-.7 3.6-1.7z"/></svg>
@@ -207,7 +227,8 @@
   </section>
 
   <section>
-    <h2>Stop guessing at the bench</h2>
+    <span class="kicker">One photo</span>
+      <h2>Stop guessing at the bench</h2>
     <p class="lede">Sighting in a rifle or pistol usually means walking shots in square by square, a box of
       ammo at a time. Here's the short version instead: shoot a group and photograph the target once. Mark your aim point, type the
       target's size, and the app finds the target and your hits, and you check them — it measures the
@@ -243,29 +264,35 @@
     </div>
 
     <div class="shots">
-      <img src="store-assets/shot_clicks.png" width="640" height="1137" loading="lazy" decoding="async" alt="Exact elevation and windage clicks for the measured group">
-      <img src="store-assets/shot_holes.png" width="640" height="1137" loading="lazy" decoding="async" alt="Hits found and ringed on a real target photo">
-      <img src="store-assets/shot_reticle.png" width="640" height="1137" loading="lazy" decoding="async" alt="Your reticle drawn to spec — an EOTech EXPS3 with holdovers">
-      <img src="store-assets/shot_nosignal.png" width="640" height="1137" loading="lazy" decoding="async" alt="Works with no signal — everything runs on the phone">
+      <img src="store-assets/v4/1_reticle.webp" width="600" height="1300" loading="lazy" decoding="async" alt="Know your holdover: your reticle drawn to published subtensions">
+      <img src="store-assets/v4/2_clicks.webp" width="600" height="1300" loading="lazy" decoding="async" alt="Photo in, clicks out: exact scope clicks from one target photo">
+      <img src="store-assets/v4/3_found.webp" width="600" height="1300" loading="lazy" decoding="async" alt="Every hit found and ringed on a real target photo">
+      <img src="store-assets/v4/4_calc.webp" width="600" height="1300" loading="lazy" decoding="async" alt="Drop, wind and clicks from the ballistic calculator">
+      <img src="store-assets/v4/5_plot.webp" width="600" height="1300" loading="lazy" decoding="async" alt="See your group: group center, aim point and the box to land in">
+      <img src="store-assets/v4/6_home.webp" width="600" height="1300" loading="lazy" decoding="async" alt="Pick up any time: sessions reopen where you left off">
+      <img src="store-assets/v4/7_confirm.webp" width="600" height="1300" loading="lazy" decoding="async" alt="Check the target before it measures">
+      <img src="store-assets/v4/8_rigs.webp" width="600" height="1300" loading="lazy" decoding="async" alt="Your rifle, your optic: firearms, optics, calibers and loads built in">
     </div>
   </section>
 
   <section>
-    <h2>Built on published numbers, not guesses</h2>
+    <span class="kicker">Maker numbers</span>
+      <h2>Built on published numbers, not guesses</h2>
     <p class="lede">Every preset traces back to a manufacturer's published figure. Where a manufacturer
       doesn't publish something, the app says so instead of inventing it — and where no maker publishes
       a subtension table under a given reticle name, that reticle is drawn from the closest documented
       pattern rather than from made-up numbers.</p>
     <div class="stats">
       <div class="stat"><b>852</b><span>firearm presets</span></div>
-      <div class="stat"><b>1,273</b><span><a href="/optics/">optics</a></span></div>
+      <div class="stat"><b>1,304</b><span><a href="/optics/">optics</a></span></div>
       <div class="stat"><b>512</b><span>factory loads</span></div>
       <div class="stat"><b>540</b><span>reticles drawn to spec</span></div>
     </div>
   </section>
 
   <section id="targets">
-    <h2>Free printable sight-in targets</h2>
+    <span class="kicker">Free targets</span>
+      <h2>Free printable sight-in targets</h2>
     <p class="lede">Print these at 100% on any home printer. The four corner markers let the app set
       the photo's scale and find your aim point automatically — the most accurate way to use it.
       Free to download and use, app or no app. There are also distance guides for sighting in at
@@ -282,7 +309,8 @@
   </section>
 
   <section>
-    <h2>Questions</h2>
+    <span class="kicker">FAQ</span>
+      <h2>Questions</h2>
     <div class="grid">
       <div class="card">
         <h3>Does it need cell service?</h3>
